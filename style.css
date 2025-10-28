@@ -1,0 +1,51 @@
+/* 基本样式 */
+body { font-family: sans-serif; }
+header { text-align: center; margin-bottom: 20px; }
+section { margin-bottom: 40px; padding: 20px; border: 1px solid #ccc; border-radius: 8px; }
+.setup-area { margin-bottom: 20px; }
+textarea { width: 300px; }
+
+/* 对阵图核心样式 */
+.bracket-container {
+    display: flex;
+    overflow-x: auto; /* 允许横向滚动查看 */
+}
+.round {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    margin-right: 50px; /* 轮次之间的间距 */
+}
+.match {
+    position: relative;
+    margin-bottom: 30px; /* 比赛之间的垂直间距 */
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+}
+.player {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    cursor: pointer;
+}
+.player:hover { background-color: #e0f7ff; }
+.player.winner { font-weight: bold; background-color: #c8e6c9; }
+.player.bye { color: #999; font-style: italic; }
+.score-input {
+    width: 40px;
+    text-align: center;
+}
+
+/* 用于连接线的伪元素 (简化版) */
+.match::after {
+    content: '';
+    position: absolute;
+    right: -25px;
+    top: 50%;
+    width: 25px;
+    height: 2px;
+    background-color: #ccc;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学校网球比赛抽签系统</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>学校网球比赛抽签及赛程</h1>
+    </header>
+
+    <main>
+        <section id="mens-singles">
+            <h2>男子单打</h2>
+            <div class="setup-area">
+                <textarea id="ms-players" rows="10" placeholder="请输入所有男单选手名单，每行一个。例如：&#10;张三 (种子)&#10;李四&#10;王五"></textarea>
+                <button id="ms-draw-button">生成男单对阵图</button>
+            </div>
+            <div class="bracket-container" id="ms-bracket-container">
+                </div>
+        </section>
+
+        </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
